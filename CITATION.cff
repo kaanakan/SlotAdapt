@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Slot-Guided Adaptation of Pre-trained Diffusion Models for Object-Centric Learning and Compositional Generation"
+message: "If you use this code, please cite the paper."
+type: software
+authors:
+  - {family-names: Akan, given-names: Adil Kaan}
+  - {family-names: Yemez, given-names: Yücel}
+preferred-citation:
+  type: conference-paper
+  title: "Slot-Guided Adaptation of Pre-trained Diffusion Models for Object-Centric Learning and Compositional Generation"
+  authors:
+    - {family-names: Akan, given-names: Adil Kaan}
+    - {family-names: Yemez, given-names: Yücel}
+  collection-title: "International Conference on Learning Representations"
+  year: 2025
+  url: "https://arxiv.org/abs/2501.15878"

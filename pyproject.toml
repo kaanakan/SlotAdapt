@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slotadapt"
+version = "1.0.0"
+description = "Slot-guided adaptation of pre-trained diffusion models for object-centric learning (ICLR 2025)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch>=2.7", "torchvision", "diffusers>=0.32", "transformers>=4.51,<5", "accelerate", "safetensors", "huggingface_hub",
+    "numpy", "scipy", "pillow", "opencv-python-headless", "pycocotools", "pyyaml",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["slotadapt"]
+
+[tool.setuptools.package-data]
+slotadapt = ["voc_trainaug.txt"]

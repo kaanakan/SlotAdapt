@@ -1,0 +1,13 @@
+# The setting reported in the ICLR 2025 paper, with working gradient clipping: 250k steps x 64 images.
+dataset: coco
+steps: 250000
+batch: 64
+lr_slots: 2.0e-5
+lr_adapters: 2.0e-5
+warmup: 2500
+clip: 1.0
+ema: 0.9999
+guidance: 0.025
+guidance_start: 40000
+guidance_full: 50000
+guidance_jump: true

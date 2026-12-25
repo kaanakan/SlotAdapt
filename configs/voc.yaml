@@ -1,0 +1,21 @@
+# PASCAL VOC trainaug, SD 2.1, with two groups of UNet projections trained at a low rate. 57,500 steps x 480 images = 27.6M.
+dataset: voc
+steps: 57500
+batch: 480
+lr_slots: 6.0e-5
+lr_adapters: 1.5e-4
+lr_unet: 1.0e-5
+unet_layers: [text, proj]
+unet_from: 5000
+warmup: 1042
+decay_from: 47500
+decay_to: 0.02
+decay_slots: false
+clip: 1.0
+ema: 0.99958
+guidance: 0.025
+guidance_start: 2500
+guidance_full: 12500
+guidance_jump: true
+slot_pull: [[0, 1.0], [47500, 1.0], [50000, 0.1]]
+unet_float32: true

@@ -1,0 +1,16 @@
+# COCO, SD 1.5, UNet fully frozen. 32,500 steps x 512 images = 16.6M images; about 5 h on 8 RTX PRO 6000.
+dataset: coco
+steps: 32500
+batch: 512
+lr_slots: 5.0e-5
+lr_adapters: 1.2e-4
+warmup: 977
+decay_from: 18750
+decay_to: 0.1
+clip: 1.0
+ema: 0.99956
+guidance: 0.025
+guidance_start: 10000
+guidance_full: 11000
+slot_pull: [[0, 0.1], [18750, 0.1], [18750, 0.3], [21250, 0.3], [22500, 0.1]]
+resolution: [[0, 256], [15000, 512]]
